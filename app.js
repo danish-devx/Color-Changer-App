@@ -1,34 +1,16 @@
-function generate() {
-   
-var alphabets = 'ABCDEFGHIJKLMNOPQRSTUVWSYZ';
+let btn = document.getElementById("changeBtn");
+let input = document.getElementById("colorCode");
 
-var chars = 'abcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()';
+btn.addEventListener("click", function() {
 
-var passwordLength = Number(document.getElementById("lengthInput").value);
+  let r = Math.floor(Math.random() * 256);
+  let g = Math.floor(Math.random() * 256);
+  let b = Math.floor(Math.random() * 256);
 
-var output = document.getElementById("passwordOutput");
+  let rgbColor = `rgb(${r}, ${g}, ${b})`;
 
-if (!passwordLength || passwordLength < 1) {
-  output.value = "Enter valid length!";
-  return;
-}
+  document.body.style.background = rgbColor;
 
-var password = '';
+  input.value = rgbColor;
 
-password += alphabets[Math.floor(Math.random()*alphabets.length)];
-
-for(var i = 1; i < passwordLength; i++){
-
-    password+=chars[Math.floor(Math.random()*chars.length)];
-}
-
-output.value = password;
-    
-}
-
-
-function clearAll() {
-    document.getElementById("lengthInput").value = "" ;
-    document.getElementById("passwordOutput").value = "" ;
-}
-
+});
