@@ -12,7 +12,7 @@ On each button click, the background changes to a randomly generated RGB color, 
 
 ## 🌐 Live Demo
 
-👉 https://danish-devx.github.io/RGB-Color-Generator/
+👉 [https://danish-devx.github.io/RGB-Color-Generator/](https://danish-devx.github.io/Color-Changer-App/)
 
 ---
 
